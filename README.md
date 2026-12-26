@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/soh4n66/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/soh4n66/DSA/tree/master/0234-palindrome-linked-list) |
+| [0349-intersection-of-two-arrays](https://github.com/soh4n66/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/soh4n66/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Stack
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/soh4n66/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0349-intersection-of-two-arrays](https://github.com/soh4n66/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [3842-toggle-light-bulbs](https://github.com/soh4n66/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/soh4n66/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0349-intersection-of-two-arrays](https://github.com/soh4n66/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Tree
 |  |
 | ------- |
@@ -46,10 +49,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/soh4n66/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0349-intersection-of-two-arrays](https://github.com/soh4n66/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [3842-toggle-light-bulbs](https://github.com/soh4n66/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/soh4n66/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [3842-toggle-light-bulbs](https://github.com/soh4n66/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
