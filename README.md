@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/soh4n66/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/soh4n66/DSA/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/soh4n66/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Tree
 |  |
@@ -69,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/soh4n66/DSA/tree/master/3894-traffic-signal-color) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/soh4n66/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
