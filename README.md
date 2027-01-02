@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/soh4n66/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0349-intersection-of-two-arrays](https://github.com/soh4n66/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [1796-second-largest-digit-in-a-string](https://github.com/soh4n66/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/soh4n66/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/soh4n66/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/soh4n66/DSA/tree/master/3894-traffic-signal-color) |
 ## Interactive
 |  |
