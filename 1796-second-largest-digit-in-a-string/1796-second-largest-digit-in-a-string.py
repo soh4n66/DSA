@@ -1,17 +1,15 @@
 class Solution:
     def secondHighest(self, s: str) -> int:
-        digits = []
+        highest = -1
+        secondHighest = -1
         for i in s:
             if i.isdigit():
-                digits.append(int(i))
+                digit = int(i)
 
-        if len(digits) == 0:
-            return -1
-        
-        uniqueDigit = set(digits)
-        sortedUD = sorted(uniqueDigit)
+                if digit>highest:
+                    secondHighest = highest
+                    highest = digit
+                elif digit<highest and digit>secondHighest:
+                    secondHighest = digit
 
-        if len(sortedUD) == 1:
-            return -1
-        else:
-            return sortedUD[-2]
+        return secondHighest
